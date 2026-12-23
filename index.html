@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Cutting: half a glass of proper chai</title>
+<meta name="description" content="Strong, sweet Mumbai chai in half-size glasses. Scroll to watch one being made, then order two.">
+<meta name="theme-color" content="#0B4F54">
+<link rel="icon" href="assets/img/glass.webp" type="image/webp">
+<link rel="preload" href="assets/fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/stall.webp" as="image">
+<link rel="preload" href="assets/img/glass.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#order">Skip to ordering</a>
+
+<header class="nav">
+  <a class="logo" href="#top">Do Cutting <span lang="hi">दो कटिंग</span></a>
+  <nav aria-label="Main">
+    <a href="#chais" data-label="menu">Our chais</a>
+    <a href="#making" data-label="spices">How it’s made</a>
+    <a class="nav-order" href="#order">Order</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="story" aria-label="How a cutting chai is made">
+    <div class="stage">
+
+      <div class="world world-back" aria-hidden="true">
+        <img class="rays" src="assets/img/rays.webp" alt="">
+        <canvas class="film" width="1600" height="900"></canvas>
+      </div>
+
+      <div class="stall" aria-hidden="true"><div class="world"><img src="assets/img/stall.webp" alt=""></div></div>
+
+      <div class="doors" id="chais">
+        <div class="door door-l">
+          <article class="panel"><h3>Kadak masala</h3><p>Boiled twice with clove, cinnamon and black pepper. The one that wakes you up.</p></article>
+          <article class="panel"><h3>Adrak</h3><p>Fresh ginger, smashed on the counter. For rain, colds and Mondays.</p></article>
+        </div>
+        <div class="door door-r">
+          <article class="panel"><h3>Elaichi</h3><p>Green cardamom cracked by hand. Softer, sweeter, good after lunch.</p></article>
+          <article class="panel"><h3>Gur</h3><p>Jaggery in place of sugar. Dark, round and a little smoky.</p></article>
+        </div>
+      </div>
+
+      <div class="world world-front" aria-hidden="true">
+        <div class="burst burst-back"></div>
+        <div class="glass">
+          <canvas class="steam" width="300" height="420"></canvas>
+          <img src="assets/img/glass.webp" alt="">
+        </div>
+        <div class="burst burst-front"></div>
+        <div class="spices"></div>
+      </div>
+
+      <div class="copy copy-hero">
+        <h1>Two halves make a better chai</h1>
+        <p>A cutting is half a glass of strong, sweet Mumbai tea. Small enough to finish hot. Good enough to order again.</p>
+        <a class="btn" href="#order">Order two cuttings</a>
+      </div>
+      <div class="copy copy-spices" id="making">
+        <h2>First, the spices</h2>
+        <p>Ginger, cardamom, clove, cinnamon and a lump of gur. Crushed, never powdered.</p>
+      </div>
+      <div class="copy copy-milk">
+        <h2>Then the milk</h2>
+        <p>Full cream, poured from a height, until the tea goes the colour of a clay cup.</p>
+      </div>
+      <div class="copy copy-dunk">
+        <h2>Now, the biscuit</h2>
+        <p>Count to two. At three it belongs to the chai.</p>
+      </div>
+      <div class="copy copy-end">
+        <h2>Nobody stops at one</h2>
+        <a class="btn" href="#order">Order two cuttings</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <form class="counter">
+      <h2>What’ll it be?</h2>
+      <ul class="lines"></ul>
+      <div class="total"><span>Total</span><output id="total"></output></div>
+      <button class="btn" type="submit">Place order</button>
+      <p class="status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p class="logo">Do Cutting <span lang="hi">दो कटिंग</span></p>
+  <p>Open from the first train to the last.</p>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
